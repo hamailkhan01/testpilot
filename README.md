@@ -2,8 +2,7 @@
 
 Write a user story or acceptance criteria in plain English. TestPilot turns it into a test plan, **adds the edge cases a careful QA engineer would add**, generates readable **Playwright** code and **runs it live** in your browser against a demo app. Switch on a planted bug and watch which test catches it.
 
-**Live demo:** _add your Vercel link here_
-
+**Live demo:** https://testpilot-coral.vercel.app 
 > Portfolio project. DemoShop (the app under test) is part of this repo.
 
 ![A planted bug caught by the generated tests](docs/screenshots/bug-caught.png)
